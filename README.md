@@ -1,6 +1,24 @@
-# Virtual Lab Task: Calorimetry Experiment Design
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="Virtual Lab Task: Calorimetry Experiment Design. Schematic illustration. A stepped line climbs across two sets of nested contours, with ruler ticks on both axes.">
+</picture>
+</h1>
+
+<p align="center"><a href="TASK.md"><b>Task</b></a> · <a href="#package-status"><b>Status</b></a> · <a href="#use"><b>Run</b></a> · <a href="app/"><b>Files</b></a></p>
 
 Choose calorimetry experiments and use their simulated measurements to certify the operating response of two synthetic protein lots. Experiment choices affect both the observations and irreversible stock consumption.
+
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="What each check covers. Setup check, one public practice case. 3 campaigns, private evaluation.">
+</picture>
+
+**On download.** The public check confirms that the practice case loads. It cannot grade a complete controller.
 
 **Task type:** Interactive simulated experimentation. **Source version:** 2.0.2.
 
@@ -36,7 +54,7 @@ Implement `app/controller.py` using the JSON-lines contract in `TASK.md` and `ap
 
 This result depends on private files and cannot be reproduced from this checkout.
 
-On 2026-10-24 this published repository was run end to end: with the private reference installed in `app/`, the private grader accepted all three campaigns (reward 1, about 10 minutes); the unchanged starter scored 0. Three historical reference runs of the source version also passed. These are local reference results in Docker, not blind solver results or platform approval.
+On 2026-10-24 this published repository was run end to end: with the private reference installed in `app/`, the private grader accepted all three campaigns (reward 1, about 10 minutes); the unchanged starter scored 0. Three historical reference runs of the source version also passed. The reference ran locally in Docker. These results establish neither blind solver performance nor platform approval.
 
 ## Reference and verifier
 

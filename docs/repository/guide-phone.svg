@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="356" viewBox="0 0 640 356" role="img" aria-label="What each check covers. Setup check, one public practice case. 3 campaigns, private evaluation.">
+<title>What each check covers. Setup check, one public practice case. 3 campaigns, private evaluation.</title>
+<rect x="0" y="0" width="640" height="356" rx="0" fill="#F8F7F2"/>
+<text x="28" y="49" text-anchor="start" font-family="Consolas, 'Liberation Mono', monospace" letter-spacing="0.5" font-size="27" fill="#805819">WHAT EACH CHECK COVERS</text>
+<path d="M28 71L612 71" stroke="#C8CFD1" stroke-width="1" fill="none"/>
+<text x="26" y="133" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="49" fill="#142538">Setup check</text>
+<text x="28" y="178" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0" font-size="30" fill="#45586B">One public practice case</text>
+<path d="M28 205L612 205" stroke="#C8CFD1" stroke-width="1" fill="none"/>
+<text x="26" y="267" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" letter-spacing="0" font-size="49" fill="#142538">3 campaigns</text>
+<text x="28" y="312" text-anchor="start" font-family="Arial, Helvetica, sans-serif" letter-spacing="0" font-size="30" fill="#45586B">Private evaluation</text>
+</svg>
